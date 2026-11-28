@@ -28,7 +28,6 @@
 userdebug_or_eng(`
   type vendor-qti-testscripts, domain, mlstrustedsubject;
   type vendor-qti-testscripts_exec, exec_type, file_type, vendor_file_type;
-  permissive vendor-qti-testscripts;
 
   domain_trans(init, vendor_shell_exec, vendor-qti-testscripts)
 
